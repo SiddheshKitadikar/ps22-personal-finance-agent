@@ -5,7 +5,7 @@ IBM watsonx Orchestrate PS 22 - Personal Finance and Budget Management Agent (BC
 **IBM University Engagement Project Submission**  
 *Exploring the Power of Agentic AI with IBM Cloud Orchestrate*
 
-- **Student Name:** Darshit Devanand Petkar (Roll No. 147)
+- **Student Name:** Siddhesh Kishor Kitadikar (Roll No. 249)
 - **Domain:** Financial Inclusion & FinTech
 - **Platform:** IBM watsonx Orchestrate on IBM Cloud (`au-syd`)
 - **Model:** GPT-OSS 120B (via RHAI on IBM Cloud)
